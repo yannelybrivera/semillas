@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Semillas de crecimiento</title>
+  <meta name="description" content="Nuestro huerto de planes: ideas, checklist y horarios.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#inicio" class="logo">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4-3-6-7-6 0 4 3 6 7 6z"/><path d="M12 12c0-4 3-6 7-6 0 4-3 6-7 6z"/></svg>
+      Semillas
+    </a>
+    <nav aria-label="Principal" id="nav">
+      <a href="#inicio" data-view="inicio">Inicio</a>
+      <a href="#planes" data-view="planes">Planes</a>
+      <a href="#bandeja" data-view="bandeja">Bandeja</a>
+      <a href="#horarios" data-view="horarios">Horarios</a>
+    </nav>
+    <button type="button" class="who-chip" id="whoChip" aria-label="Cambiar quién eres"></button>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+  <main id="app" class="container" aria-live="polite"></main>
+
+  <dialog id="loginDialog" class="dialog">
+    <form id="loginForm" method="dialog">
+      <h2>Bienvenida al huerto</h2>
+      <p>Elige tu semilla y escribe la clave del grupo.</p>
+      <fieldset class="seed-picker" id="seedPicker">
+        <legend>¿Quién eres?</legend>
+      </fieldset>
+      <div class="field" id="keyField">
+        <label for="keyInput">Clave del grupo</label>
+        <input id="keyInput" type="password" autocomplete="current-password">
+      </div>
+      <p class="error" id="loginError" role="alert"></p>
+      <button type="submit" class="btn btn-primary">Entrar</button>
+    </form>
+  </dialog>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
